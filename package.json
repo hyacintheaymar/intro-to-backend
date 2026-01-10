@@ -1,0 +1,31 @@
+{
+  "name": "intro-to-backend",
+  "version": "1.0.0",
+  "description": "a tutorial for intro to backend",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node backend/index.js",
+    "dev": "nodemon backend/index.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hyacintheaymar/intro-to-backend.git"
+  },
+  "author": "hyacintheaymar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/hyacintheaymar/intro-to-backend/issues"
+  },
+  "homepage": "https://github.com/hyacintheaymar/intro-to-backend#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.2"
+  }
+}
