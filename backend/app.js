@@ -13,23 +13,40 @@ app.use("/api/users", userRoutes); // mount user routes at /api/users
 
 // example route: http://localhost:8000/api/users/register
 
-export default app;*/
+export default app;
 
 import express from "express";
-import userRoutes from "./src/routes/user.routes.js";
 
 const app = express();
 
 // middlewares
 app.use(express.json());
 
+import userRouter from "./src/routes/user.routes.js";
+import postRouter from "./src/routes/post.route.js";
+
+
 // routes
-app.use("/api/users", userRoutes);
+app.use("/api/users", userRouter);
+app.use("/api/posts", postRouter);
 
 // test route (très utile)
 app.get("/", (req, res) => {
   res.send("API is running");
 });
+
+export default app;*/
+
+import express from "express";
+import userRoutes from "./src/routes/user.routes.js";
+import postRoutes from "./src/routes/post.route.js"; // Vérifie que c'est décommenté
+
+const app = express();
+
+app.use(express.json());
+
+app.use("/api/users", userRoutes);
+app.use("/api/posts", postRoutes); // Vérifie que c'est décommenté
 
 export default app;
 
